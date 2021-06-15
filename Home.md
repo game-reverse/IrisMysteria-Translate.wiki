@@ -22,6 +22,10 @@ https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult-im
 ### 关闭本补丁方法：
 * 在Quantumult或QuantumultX中关闭url重写（url rewrite）
 * 可能需要清除缓存重新加载
+### 说明：
+* 本补丁会随时更新，但不需要重新配置
+* 新活动刚开始时建议关闭本机翻补丁，因为机翻内容同步速度慢于官方发布速度，会造成程序报错无法阅读剧情的为题
+* 如果阅读部分剧情时程序出错无法加载，请关闭本机翻补丁
 
 ***
 
