@@ -31,3 +31,4 @@ https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult-im
 * 禁止直播、录播安装了本补丁的游戏视频。
 * 禁止转载，禁止擅自修改补丁内容并再次发布。
 * 不提供游戏本体，想了解如何下载游戏的朋友可前往八月社吧、爱丽丝圣礼吧看相关指引贴。
+* 一切问题均可提issue或联系QQ971921596，不要在贴吧或群里讨论机翻补丁任何问题
