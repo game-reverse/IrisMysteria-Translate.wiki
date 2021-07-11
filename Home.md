@@ -12,19 +12,9 @@
 * 部分技能汉化，由梦之圣礼汉化组制作  
 
 ### 配置教程：
-* 安装方法同汉化组精翻补丁  
-* 本补丁已包含汉化组精翻补丁，请先卸载精翻补丁，即删除订阅链接（QuantumultX）或者从配置文件中删除精翻补丁相关内容（Quantumult）
-* 添加新的订阅链接（QuantumultX）  
-https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult_X-imys-CloudTranslate.conf
-* 或者在配置文件中添加以下链接中的内容（Quantumult）  
-https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult-imys-CloudTranslate.txt
-* 详细安装方法如下  
-* [iOS汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁使用说明)  
-* [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
-### 关闭本补丁方法：
-* 在Quantumult或QuantumultX中关闭url重写（url rewrite）
-* 可能需要清除缓存重新加载
-* 关闭后即可阅读原文
+* [iOS机翻补丁配置教程](https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/iOS机翻补丁配置教程)  
+* [网页版机翻补丁配置教程](https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/网页版机翻补丁配置教程)  
+
 ### 说明：
 * 本补丁会随时更新，但不需要重新配置
 * 新活动刚开始时建议关闭本机翻补丁，因为机翻内容同步速度慢于官方发布速度，会造成程序报错无法阅读剧情的为题
