@@ -11,6 +11,7 @@
 ### 配置教程：
 * [iOS汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/iOS汉化补丁配置教程)  
 * [网页版汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/网页版汉化补丁配置教程)  
+* [安卓汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria-CloudTranslate/wiki/安卓汉化补丁使用说明)  
 
 ### 说明：
 * 除安卓版外，本补丁会随时更新，不需要重新配置
