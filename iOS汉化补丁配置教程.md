@@ -1,8 +1,5 @@
-## iOS机翻补丁配置教程
-
-### 注意：网页版需要重新下载json ，删除旧记录，并重新导入，ios版需要重新安装补丁，更新“url重写”的订阅
-
-* 安装方法同汉化组精翻补丁  
+## iOS汉化补丁配置教程
+* 安装方法同汉化组补丁  
 * 本补丁已包含汉化组精翻补丁，请先卸载精翻补丁，即删除订阅链接（QuantumultX）或者从配置文件中删除精翻补丁相关内容（Quantumult）
 * 添加新的订阅链接（QuantumultX）  
 https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult_X-imys-CloudTranslate.conf
