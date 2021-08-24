@@ -1,5 +1,5 @@
 ## iOS汉化补丁配置教程
-* 安装方法同汉化组补丁  
+* 安装方法同汉化组补丁，唯独第三步添加的配置链接不同  
 * 本补丁已包含汉化组精翻补丁，请先卸载精翻补丁，即删除订阅链接（QuantumultX）或者从配置文件中删除精翻补丁相关内容（Quantumult）
 * 添加新的订阅链接（QuantumultX）  
 https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult_X-imys-CloudTranslate.conf
