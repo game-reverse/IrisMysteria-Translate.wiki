@@ -8,7 +8,7 @@
 https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult_X-imys-CloudTranslate.conf
 * 或者在配置文件中添加以下链接中的内容（Quantumult）  
 https://github.com/greenjerry/IrisMysteria-CloudTranslate/raw/main/quantumult-imys-CloudTranslate.txt
-* 详细安装方法如下  
+* 详细安装方法如下，但请使用上面的订阅链接    
 * [iOS汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁使用说明)  
 * [iOS汉化补丁疑难解答](https://github.com/greenjerry/IrisMysteria/wiki/iOS汉化补丁疑难解答)
 ### 关闭本补丁方法：
