@@ -16,7 +16,10 @@
 * [iOS汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-Translate/wiki/iOS汉化补丁配置教程)  
 * [网页版汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-Translate/wiki/网页版汉化补丁配置教程)  
 * [安卓汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria-Translate/wiki/安卓汉化补丁使用说明)  
-* 请点击此处下载-->[安卓汉化补丁下载地址](https://imys.beaa.cn/android-full-v1.0.zip) &ensp;<--请点击此链接下载    
+### 安卓版下载地址：  
+* [安卓汉化补丁下载地址](https://imys.beaa.cn/android-full-v1.0.zip) &ensp; 
+* [20210826追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20210826.zip)&ensp; 
+* [20210915追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20210915.zip)&ensp; 
 
 ### 说明：
 * 除安卓版外，本补丁会随时更新，不需要重新配置
