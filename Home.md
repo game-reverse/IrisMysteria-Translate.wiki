@@ -22,14 +22,14 @@
 * [网页版汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-Translate/wiki/网页版汉化补丁配置教程)  
 * [安卓汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria-Translate/wiki/安卓汉化补丁使用说明)  
 ### 安卓版下载地址：  
-* [安卓汉化补丁下载地址](https://imys.beaa.cn/android-full-v1.0.zip) &ensp; 
-* [20210826追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20210826.zip)&ensp; 
-* [20210915追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20210915.zip)&ensp; 
-* [20211021追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20211021.zip)&ensp; 
-* [20211028追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20211028.zip)&ensp; 
-* [20211119追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20211119.zip)&ensp; 
-* [20211229追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20211229.zip)&ensp; 
-* [20220210追加内容下载地址](https://imys.beaa.cn/android-v1.0-add-20220210.zip)&ensp; 
+* [安卓汉化补丁下载地址](https://imys.xdrv.cn/android-full-v1.0.zip) &ensp; 
+* [20210826追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210826.zip)&ensp; 
+* [20210915追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210915.zip)&ensp; 
+* [20211021追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20211021.zip)&ensp; 
+* [20211028追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20211028.zip)&ensp; 
+* [20211119追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20211119.zip)&ensp; 
+* [20211229追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20211229.zip)&ensp; 
+* [20220210追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20220210.zip)&ensp; 
 
 ### 说明：
 * 除安卓版外，本补丁会随时更新，不需要重新配置
