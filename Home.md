@@ -7,6 +7,7 @@
 2021.08.24:发布v1.0  
 2022.03.19:发布v1.1，服务器域名修改，更新最新活动内容，请所有人立刻更新  
 2022.04.01:更新最新活动内容，需要v1.1版本补丁本体，iOS与WebGL版自动更新，仅安卓版需要手动安装追加补丁，见安卓汉化补丁使用说明   
+2022.04.29:更新最新活动内容，需要v1.1版本补丁本体，iOS与WebGL版自动更新，仅安卓版需要手动安装追加补丁，见安卓汉化补丁使用说明   
 <!--
 2021.08.27:更新最新活动内容，iOS与WebGL版自动更新，仅安卓版需要手动安装追加补丁，见安卓汉化补丁使用说明  
 2021.09.15:更新最新活动内容，iOS与WebGL版自动更新，仅安卓版需要手动安装追加补丁，见安卓汉化补丁使用说明  
@@ -28,7 +29,8 @@
 * [安卓汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria-Translate/wiki/安卓汉化补丁使用说明)  
 ### 安卓版下载地址：  
 * [安卓汉化补丁下载地址](https://imys.xdrv.cn/android-full-v1.1.zip) &ensp; 
-* [20220401追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220401.zip)&ensp; 
+* [20220401追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220401.zip)&ensp;
+* [20220429追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220429.zip)&ensp;
 <!--
 * [20210826追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210826.zip)&ensp; 
 * [20210915追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210915.zip)&ensp; 
