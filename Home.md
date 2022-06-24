@@ -32,7 +32,7 @@
 * [安卓汉化补丁下载地址](https://imys.xdrv.cn/android-full-v1.1.zip) &ensp; 
 * [20220401追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220401.zip)&ensp;
 * [20220429追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220429.zip)&ensp;
-* [20220624追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220429.zip)&ensp;
+* [20220624追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220624.zip)&ensp;
 <!--
 * [20210826追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210826.zip)&ensp; 
 * [20210915追加内容下载地址](https://imys.xdrv.cn/android-v1.0-add-20210915.zip)&ensp; 
