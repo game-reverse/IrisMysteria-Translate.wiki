@@ -29,7 +29,8 @@
 * [iOS汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-Translate/wiki/iOS汉化补丁配置教程)  
 * [网页版汉化补丁配置教程](https://github.com/greenjerry/IrisMysteria-Translate/wiki/网页版汉化补丁配置教程)  
 * [安卓汉化补丁使用说明](https://github.com/greenjerry/IrisMysteria-Translate/wiki/安卓汉化补丁使用说明)  
-### 安卓版下载地址：  
+### 安卓版下载地址：
+* 每个追加内容包仅包含两次更新间的新内容，想要获得完全汉化的请下载**所有**追加内容包  
 * [安卓汉化补丁下载地址](https://imys.xdrv.cn/android-full-v1.1.zip) &ensp; 
 * [20220401追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220401.zip)&ensp;
 * [20220429追加内容下载地址](https://imys.xdrv.cn/android-v1.1-add-20220429.zip)&ensp;
